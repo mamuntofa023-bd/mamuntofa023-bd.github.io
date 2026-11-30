@@ -4,47 +4,63 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Md. Mamun Or-Rashid Tazim</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-html{scroll-behavior:smooth;scroll-padding-top:56px}
-body{font-family:Arial,sans-serif;background:#f4f6f8;color:#222;line-height:1.65}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:'Inter',Arial,sans-serif;background:#f4f6fb;color:#1B133C;line-height:1.65}
 a{color:#1f6fd1}
 #intro{position:fixed;inset:0;background:linear-gradient(135deg,#14284a,#1f6f8b);z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;transition:opacity .7s,visibility .7s}
 #intro.hide{opacity:0;visibility:hidden}
-#intro .ar{font-size:2.6rem;opacity:0;animation:fadeUp 1s .3s forwards}
-#intro .en{font-size:1.5rem;margin-top:10px;letter-spacing:1px;opacity:0;animation:fadeUp 1s 1s forwards}
-#intro .sub{margin-top:18px;font-size:.9rem;opacity:0;animation:fadeUp 1s 1.7s forwards}
-@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-nav{background:#14284a;position:sticky;top:0;z-index:50;display:flex;overflow-x:auto;gap:4px;padding:8px}
-nav a{color:#fff;text-decoration:none;padding:6px 12px;border-radius:6px;font-size:.9rem;white-space:nowrap;transition:background .2s,transform .15s}
-nav a:active{background:#2c4a7c;transform:scale(.94)}
-header{background:linear-gradient(135deg,#1f3a5f,#1f6f8b);color:#fff;text-align:center;padding:45px 20px}
-.profile{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid #fff;margin-bottom:14px}
-header h1{font-size:1.8rem;margin-bottom:6px}
-header p{opacity:.92}
+#intro .ar{font-size:2.6rem;opacity:0;animation:fu 1s .3s forwards}
+#intro .en{font-size:1.5rem;margin-top:10px;opacity:0;animation:fu 1s 1s forwards}
+#intro .sub{margin-top:18px;font-size:.9rem;opacity:0;animation:fu 1s 1.7s forwards}
+@keyframes fu{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero{position:relative;min-height:100vh;overflow:hidden;display:flex;flex-direction:column;background:linear-gradient(160deg,#e6e9ff 0%,#f6e6f5 50%,#fde7d6 100%)}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(70px);opacity:.55}
+.hero:before{width:320px;height:320px;background:#b9c4ff;top:-80px;left:-80px}
+.hero:after{width:300px;height:300px;background:#ffc9a3;bottom:-60px;right:-60px}
+nav{position:sticky;top:0;z-index:50;display:flex;justify-content:center;padding:14px 10px 0}
+.pill{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.75);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:14px;padding:10px 14px;box-shadow:0 1px 4px rgba(0,0,0,.08);max-width:100%}
+.pill svg{flex:none}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.links::-webkit-scrollbar{display:none}
+.links a{color:rgba(27,19,60,.8);text-decoration:none;font-size:.88rem;font-weight:500;padding:6px 10px;border-radius:8px;white-space:nowrap;transition:background .2s,transform .15s}
+.links a:active{background:rgba(27,19,60,.08);transform:scale(.94)}
+.content{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px 18px 50px}
+.profile{width:104px;height:104px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 4px 14px rgba(0,0,0,.15);margin-bottom:18px}
+.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(27,19,60,.1);background:rgba(255,255,255,.75);border-radius:12px;padding:8px 14px;font-size:.85rem;font-weight:500;margin-bottom:22px}
+.badge i{background:#f97316;color:#fff;font-style:normal;font-weight:700;font-size:.7rem;width:20px;height:20px;border-radius:5px;display:inline-flex;align-items:center;justify-content:center}
+h1{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(2.6rem,9vw,5.2rem);line-height:.98;letter-spacing:-.02em;max-width:900px}
+h1 em{font-style:italic}
+.lead{margin-top:20px;max-width:640px;font-size:clamp(.9rem,2.6vw,1.05rem);color:rgba(27,19,60,.72)}
+.cta{margin-top:28px;display:inline-block;text-decoration:none;background:#fefefe;color:#1B133C;font-weight:600;font-size:.92rem;padding:13px 28px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.15);transition:box-shadow .3s,transform .15s}
+.cta:active{transform:scale(.95);box-shadow:0 6px 16px rgba(0,0,0,.2)}
 main{max-width:800px;margin:25px auto;padding:0 16px}
-section{background:#fff;padding:22px;margin-bottom:20px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+section{background:#fff;padding:22px;margin-bottom:20px;border-radius:12px;box-shadow:0 2px 6px rgba(0,0,0,.07)}
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}
 .reveal.show{opacity:1;transform:none}
-h2{color:#1f3a5f;margin-bottom:12px;border-bottom:2px solid #e1e6ec;padding-bottom:6px;font-size:1.3rem}
-h3{color:#1f3a5f;margin:6px 0;font-size:1.05rem}
+h2{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:1.7rem;margin-bottom:12px;border-bottom:2px solid #e8eaf3;padding-bottom:6px}
+h3{margin:4px 0;font-size:1.02rem}
 ul{padding-left:20px}li{margin-bottom:6px}
-.card{border:1px solid #e1e6ec;border-radius:8px;padding:14px;margin-bottom:12px;background:#fafbfc;transition:transform .2s,box-shadow .2s}
+.card{border:1px solid #e8eaf3;border-radius:10px;padding:14px;margin-bottom:12px;background:#fafbff;transition:transform .2s,box-shadow .2s}
 .card:active{transform:scale(.98);box-shadow:0 3px 10px rgba(0,0,0,.12)}
 .tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
-.tag{background:#e8f0fb;color:#1f3a5f;padding:8px 14px;border-radius:20px;transition:transform .15s}
+.tag{background:#eceffd;padding:8px 14px;border-radius:20px;transition:transform .15s}
 .tag:active{transform:scale(.92)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:10px}
-.grid figure{border:1px solid #e1e6ec;border-radius:8px;overflow:hidden;background:#fafbfc}
+.grid figure{border:1px solid #e8eaf3;border-radius:10px;overflow:hidden;background:#fafbff}
 .grid img{width:100%;height:140px;object-fit:cover;display:block;cursor:pointer;transition:transform .2s}
 .grid img:active{transform:scale(.96)}
 .grid figcaption{padding:8px;text-align:center;font-size:.85rem}
-video{width:100%;border-radius:8px;margin-top:10px;background:#000}
-.btn{display:inline-block;background:#1f3a5f;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;margin:4px 6px 4px 0;transition:transform .15s}
+video{width:100%;border-radius:10px;margin-top:10px;background:#000}
+.btn{display:inline-block;background:#1B133C;color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px;margin:4px 6px 4px 0;transition:transform .15s}
 .btn:active{transform:scale(.93)}
 #lightbox{display:none;position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:200;align-items:center;justify-content:center;padding:14px}
 #lightbox img{max-width:100%;max-height:90vh;border-radius:6px}
-.ripple{position:fixed;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:rgba(31,111,209,.45);pointer-events:none;z-index:300;animation:rip .5s forwards}
+.ripple{position:fixed;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:rgba(31,111,209,.4);pointer-events:none;z-index:300;animation:rip .5s forwards}
 @keyframes rip{to{transform:scale(5);opacity:0}}
 footer{text-align:center;padding:20px;color:#666;font-size:.9rem}
 </style>
@@ -57,22 +73,29 @@ footer{text-align:center;padding:20px;color:#666;font-size:.9rem}
   <div class="sub">Welcome to my website</div>
 </div>
 
-<nav>
-  <a href="#home">Home</a><a href="#education">Education</a><a href="#labs">Labs</a>
-  <a href="#certificates">Certificates</a><a href="#skills">Skills</a><a href="#hobbies">Hobbies</a>
-  <a href="#social">Social</a><a href="#contact">Contact</a>
-</nav>
-
-<header id="home">
-  <img src="photo.jpg" alt="Md. Mamun Or-Rashid Tazim" class="profile">
-  <h1>Md. Mamun Or-Rashid Tazim</h1>
-  <p>Student of Industrial and Production Engineering (IPE)<br>Jashore University of Science and Technology</p>
-</header>
+<div class="hero" id="home">
+  <nav>
+    <div class="pill">
+      <svg width="24" height="24" viewBox="0 0 256 256" fill="#1B133C" aria-hidden="true"><path d="M 256 256 L 128 256 L 0 128 L 128 128 Z"/><path d="M 256 128 L 128 128 L 0 0 L 128 0 Z"/></svg>
+      <div class="links">
+        <a href="#education">Education</a><a href="#labs">Labs</a><a href="#certificates">Certificates</a>
+        <a href="#skills">Skills</a><a href="#hobbies">Hobbies</a><a href="#social">Social</a><a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+  <div class="content">
+    <img src="photo.jpg" alt="Md. Mamun Or-Rashid Tazim" class="profile">
+    <div class="badge"><i>J</i>IPE · Jashore University of Science and Technology</div>
+    <h1>Md. Mamun Or-Rashid <em>Tazim</em></h1>
+    <p class="lead">Student of Industrial and Production Engineering. Here you can see my personal information: my education, my lab experience, my certificates, my skills and how to contact me.</p>
+    <a class="cta" href="#education">View My Information</a>
+  </div>
+</div>
 
 <main>
 <section class="reveal">
   <h2>About Me</h2>
-  <p>Assalamu Alaikum! I am Md. Mamun Or-Rashid Tazim, a 1st year, 1st semester student of Industrial and Production Engineering at Jashore University of Science and Technology. I am curious about AI and AI automation, and I am learning to build things, including this website, with the help of AI.</p>
+  <p>Assalamu Alaikum! I am Md. Mamun Or-Rashid Tazim, a 1st year, 1st semester student of Industrial and Production Engineering at Jashore University of Science and Technology. I am curious about AI and AI automation, and I am always learning new things.</p>
 </section>
 
 <section id="education" class="reveal">
@@ -85,13 +108,11 @@ footer{text-align:center;padding:20px;color:#666;font-size:.9rem}
 <section id="labs" class="reveal">
   <h2>🟠 Lab Experience in the 1st Semester</h2>
   <p>My 1st semester is almost over. I completed 4 lab courses. Here is what I did and learned in each.</p>
-
   <div class="card">
     <h3>1. Workshop Practice</h3>
     <p>In the workshop I got hands-on experience with basic manufacturing: <b>Drilling, Welding, Lathe Turning</b> and <b>Filing</b>. I learned how to use the tools safely and how to shape metal into a required size.</p>
     <video controls preload="none" playsinline><source src="workshop-lab.mp4" type="video/mp4"></video>
   </div>
-
   <div class="card">
     <h3>2. Mechanical Engineering Drawing</h3>
     <p>Here we learned to draw 3D objects on paper and show them from different views: <b>Orthographic View, Isometric View</b> and <b>Sectional View</b>. This course taught me how engineers share a design clearly. Tap a drawing to see it bigger.</p>
@@ -102,7 +123,6 @@ footer{text-align:center;padding:20px;color:#666;font-size:.9rem}
       <figure><img src="drawing4.jpg" alt="Drawing 4" onclick="openBox(this.src)"><figcaption>Drawing 4</figcaption></figure>
     </div>
   </div>
-
   <div class="card">
     <h3>3. Chemistry Sessional</h3>
     <p>Experiments we performed:</p>
@@ -117,7 +137,6 @@ footer{text-align:center;padding:20px;color:#666;font-size:.9rem}
     </ul>
     <video controls preload="none" playsinline><source src="chemistry-lab.mp4" type="video/mp4"></video>
   </div>
-
   <div class="card">
     <h3>4. English Language Practice</h3>
     <p>This is a speaking lab where we practice spoken English. We talk in class, learn correct pronunciation and grammar, and build the confidence to communicate clearly in daily life and in future workplaces.</p>
