@@ -1,64 +1,184 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Md. Mamun Or-Rashid Tazim</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: Arial, sans-serif; background: #f4f6f8; color: #222; line-height: 1.6; }
-    header { background: #1f3a5f; color: white; text-align: center; padding: 50px 20px; }
-    .profile { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 4px solid white; margin-bottom: 15px; }
-    header h1 { font-size: 2rem; margin-bottom: 8px; }
-    header p { font-size: 1.1rem; opacity: 0.9; }
-    main { max-width: 800px; margin: 30px auto; padding: 0 20px; }
-    section { background: white; padding: 25px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
-    h2 { color: #1f3a5f; margin-bottom: 12px; border-bottom: 2px solid #e1e6ec; padding-bottom: 6px; }
-    ul { padding-left: 20px; }
-    li { margin-bottom: 8px; }
-    footer { text-align: center; padding: 20px; color: #666; font-size: 0.9rem; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Md. Mamun Or-Rashid Tazim</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;scroll-padding-top:56px}
+body{font-family:Arial,sans-serif;background:#f4f6f8;color:#222;line-height:1.65}
+a{color:#1f6fd1}
+#intro{position:fixed;inset:0;background:linear-gradient(135deg,#14284a,#1f6f8b);z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;transition:opacity .7s,visibility .7s}
+#intro.hide{opacity:0;visibility:hidden}
+#intro .ar{font-size:2.6rem;opacity:0;animation:fadeUp 1s .3s forwards}
+#intro .en{font-size:1.5rem;margin-top:10px;letter-spacing:1px;opacity:0;animation:fadeUp 1s 1s forwards}
+#intro .sub{margin-top:18px;font-size:.9rem;opacity:0;animation:fadeUp 1s 1.7s forwards}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+nav{background:#14284a;position:sticky;top:0;z-index:50;display:flex;overflow-x:auto;gap:4px;padding:8px}
+nav a{color:#fff;text-decoration:none;padding:6px 12px;border-radius:6px;font-size:.9rem;white-space:nowrap;transition:background .2s,transform .15s}
+nav a:active{background:#2c4a7c;transform:scale(.94)}
+header{background:linear-gradient(135deg,#1f3a5f,#1f6f8b);color:#fff;text-align:center;padding:45px 20px}
+.profile{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid #fff;margin-bottom:14px}
+header h1{font-size:1.8rem;margin-bottom:6px}
+header p{opacity:.92}
+main{max-width:800px;margin:25px auto;padding:0 16px}
+section{background:#fff;padding:22px;margin-bottom:20px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.08)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}
+.reveal.show{opacity:1;transform:none}
+h2{color:#1f3a5f;margin-bottom:12px;border-bottom:2px solid #e1e6ec;padding-bottom:6px;font-size:1.3rem}
+h3{color:#1f3a5f;margin:6px 0;font-size:1.05rem}
+ul{padding-left:20px}li{margin-bottom:6px}
+.card{border:1px solid #e1e6ec;border-radius:8px;padding:14px;margin-bottom:12px;background:#fafbfc;transition:transform .2s,box-shadow .2s}
+.card:active{transform:scale(.98);box-shadow:0 3px 10px rgba(0,0,0,.12)}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.tag{background:#e8f0fb;color:#1f3a5f;padding:8px 14px;border-radius:20px;transition:transform .15s}
+.tag:active{transform:scale(.92)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:10px}
+.grid figure{border:1px solid #e1e6ec;border-radius:8px;overflow:hidden;background:#fafbfc}
+.grid img{width:100%;height:140px;object-fit:cover;display:block;cursor:pointer;transition:transform .2s}
+.grid img:active{transform:scale(.96)}
+.grid figcaption{padding:8px;text-align:center;font-size:.85rem}
+video{width:100%;border-radius:8px;margin-top:10px;background:#000}
+.btn{display:inline-block;background:#1f3a5f;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;margin:4px 6px 4px 0;transition:transform .15s}
+.btn:active{transform:scale(.93)}
+#lightbox{display:none;position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:200;align-items:center;justify-content:center;padding:14px}
+#lightbox img{max-width:100%;max-height:90vh;border-radius:6px}
+.ripple{position:fixed;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:rgba(31,111,209,.45);pointer-events:none;z-index:300;animation:rip .5s forwards}
+@keyframes rip{to{transform:scale(5);opacity:0}}
+footer{text-align:center;padding:20px;color:#666;font-size:.9rem}
+</style>
 </head>
 <body>
 
-  <header>
-    <img src="photo.jpg" alt="Md. Mamun Or-Rashid Tazim" class="profile">
-    <h1>Md. Mamun Or-Rashid Tazim</h1>
-    <p>Student of Industrial and Production Engineering</p>
-  </header>
+<div id="intro">
+  <div class="ar">السلام عليكم</div>
+  <div class="en">Assalamu Alaikum</div>
+  <div class="sub">Welcome to my website</div>
+</div>
 
-  <main>
-    <section id="about">
-      <h2>About Me</h2>
-      <p>Hello! I am Md. Mamun Or-Rashid Tazim. I am a student at Jashore University of Science and Technology. I am interested in AI and AI automation, and I am learning to build things with the help of AI.</p>
-    </section>
+<nav>
+  <a href="#home">Home</a><a href="#education">Education</a><a href="#labs">Labs</a>
+  <a href="#certificates">Certificates</a><a href="#skills">Skills</a><a href="#hobbies">Hobbies</a>
+  <a href="#social">Social</a><a href="#contact">Contact</a>
+</nav>
 
-    <section id="education">
-      <h2>Education</h2>
-      <ul>
-        <li><strong>B.Sc. in Industrial and Production Engineering</strong> - Jashore University of Science and Technology (currently studying)</li>
-        <li><strong>HSC</strong> - Shaheed Police Smrity College, Dhaka</li>
-        <li><strong>SSC</strong> - Moukaran Abdul Malek Secondary School</li>
-      </ul>
-    </section>
+<header id="home">
+  <img src="photo.jpg" alt="Md. Mamun Or-Rashid Tazim" class="profile">
+  <h1>Md. Mamun Or-Rashid Tazim</h1>
+  <p>Student of Industrial and Production Engineering (IPE)<br>Jashore University of Science and Technology</p>
+</header>
 
-    <section id="interests">
-      <h2>Interests</h2>
-      <ul>
-        <li>Artificial Intelligence</li>
-        <li>AI Automation</li>
-      </ul>
-    </section>
+<main>
+<section class="reveal">
+  <h2>About Me</h2>
+  <p>Assalamu Alaikum! I am Md. Mamun Or-Rashid Tazim, a 1st year, 1st semester student of Industrial and Production Engineering at Jashore University of Science and Technology. I am curious about AI and AI automation, and I am learning to build things, including this website, with the help of AI.</p>
+</section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>Email: <a href="mailto:mamun.tofa023.com">mamun.tofa023.com</a></p>
-    </section>
-  </main>
+<section id="education" class="reveal">
+  <h2>🟠 Education</h2>
+  <div class="card"><h3>University</h3>Jashore University of Science and Technology<br>1st Year, 1st Semester (IPE)</div>
+  <div class="card"><h3>College</h3>Shaheed Police Smrity College<br>HSC GPA: 4.75</div>
+  <div class="card"><h3>School</h3>Moukaran Abdul Malek Secondary School<br>SSC GPA: 5.00</div>
+</section>
 
-  <footer>
-    &copy; 2026 Md. Mamun Or-Rashid Tazim
-  </footer>
+<section id="labs" class="reveal">
+  <h2>🟠 Lab Experience in the 1st Semester</h2>
+  <p>My 1st semester is almost over. I completed 4 lab courses. Here is what I did and learned in each.</p>
 
+  <div class="card">
+    <h3>1. Workshop Practice</h3>
+    <p>In the workshop I got hands-on experience with basic manufacturing: <b>Drilling, Welding, Lathe Turning</b> and <b>Filing</b>. I learned how to use the tools safely and how to shape metal into a required size.</p>
+    <video controls preload="none" playsinline><source src="workshop-lab.mp4" type="video/mp4"></video>
+  </div>
+
+  <div class="card">
+    <h3>2. Mechanical Engineering Drawing</h3>
+    <p>Here we learned to draw 3D objects on paper and show them from different views: <b>Orthographic View, Isometric View</b> and <b>Sectional View</b>. This course taught me how engineers share a design clearly. Tap a drawing to see it bigger.</p>
+    <div class="grid">
+      <figure><img src="drawing1.jpg" alt="Drawing 1" onclick="openBox(this.src)"><figcaption>Drawing 1</figcaption></figure>
+      <figure><img src="drawing2.jpg" alt="Drawing 2" onclick="openBox(this.src)"><figcaption>Drawing 2</figcaption></figure>
+      <figure><img src="drawing3.jpg" alt="Drawing 3" onclick="openBox(this.src)"><figcaption>Drawing 3</figcaption></figure>
+      <figure><img src="drawing4.jpg" alt="Drawing 4" onclick="openBox(this.src)"><figcaption>Drawing 4</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>3. Chemistry Sessional</h3>
+    <p>Experiments we performed:</p>
+    <ul>
+      <li>Purification of commercial sodium chloride (NaCl) by recrystallization and salting out process</li>
+      <li>Preparation of Ferrous Ammonium Sulphate (Mohr’s salt), FeSO₄·(NH₄)₂SO₄·6H₂O</li>
+      <li>Standardization of NaOH solution with standard oxalic acid solution</li>
+      <li>Standardization of HCl solution with a secondary standard solution of NaOH</li>
+      <li>Standardization of HCl solution with a standard solution of sodium carbonate (Na₂CO₃)</li>
+      <li>Determination of melting point and effect of impurity on melting point of a binary mixture</li>
+      <li>Determination of boiling point of organic liquids and purification of a liquid by distillation</li>
+    </ul>
+    <video controls preload="none" playsinline><source src="chemistry-lab.mp4" type="video/mp4"></video>
+  </div>
+
+  <div class="card">
+    <h3>4. English Language Practice</h3>
+    <p>This is a speaking lab where we practice spoken English. We talk in class, learn correct pronunciation and grammar, and build the confidence to communicate clearly in daily life and in future workplaces.</p>
+  </div>
+</section>
+
+<section id="certificates" class="reveal">
+  <h2>🟠 Certificates of Completion</h2>
+  <p>Tap a certificate to see it bigger.</p>
+  <div class="grid">
+    <figure><img src="cert-workplace-communication.jpg" alt="Workplace Communication Essentials" onclick="openBox(this.src)"><figcaption>Workplace Communication Essentials</figcaption></figure>
+    <figure><img src="cert-cognitive-empowerment.jpg" alt="Unleashing Cognitive Empowerment" onclick="openBox(this.src)"><figcaption>Unleashing Cognitive Empowerment</figcaption></figure>
+    <figure><img src="cert-excel-essentials.jpg" alt="Excel Essentials for Workplace Productivity" onclick="openBox(this.src)"><figcaption>Excel Essentials for Workplace Productivity</figcaption></figure>
+  </div>
+</section>
+
+<section id="skills" class="reveal">
+  <h2>🟠 Skills I Want to Learn Well</h2>
+  <div class="tags">
+    <div class="tag">SolidWorks</div><div class="tag">Artificial Intelligence</div>
+    <div class="tag">AI Automation</div><div class="tag">Excel</div><div class="tag">AutoCAD</div>
+  </div>
+</section>
+
+<section id="hobbies" class="reveal">
+  <h2>🟠 Hobbies</h2>
+  <div class="tags">
+    <div class="tag">📖 Reading</div><div class="tag">🏸 Badminton</div><div class="tag">📷 Photography</div>
+  </div>
+</section>
+
+<section id="social" class="reveal">
+  <h2>🟠 Social Links</h2>
+  <a class="btn" href="https://www.facebook.com/mamun.or.rashid.tofa69" target="_blank" rel="noopener">Facebook</a>
+  <a class="btn" href="https://www.linkedin.com/in/md-mamun-or-rashid-tazim-240591408" target="_blank" rel="noopener">LinkedIn</a>
+</section>
+
+<section id="contact" class="reveal">
+  <h2>🟠 Contact</h2>
+  <p>📞 Mobile &amp; WhatsApp: <a href="tel:+8801521710438">01521710438</a></p>
+  <a class="btn" href="https://wa.me/8801521710438" target="_blank" rel="noopener">Message on WhatsApp</a>
+  <h2 style="margin-top:18px">🟠 Current Location</h2>
+  <p>📍 Ambottola Bazar, Jashore</p>
+</section>
+</main>
+
+<div id="lightbox" onclick="this.style.display='none'"><img id="lbimg" src="" alt=""></div>
+<footer>&copy; 2026 Md. Mamun Or-Rashid Tazim</footer>
+
+<script>
+function openBox(s){document.getElementById('lbimg').src=s;document.getElementById('lightbox').style.display='flex'}
+var intro=document.getElementById('intro');
+function closeIntro(){intro.classList.add('hide')}
+setTimeout(closeIntro,3200);intro.addEventListener('click',closeIntro);
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('show');io.unobserve(x.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+document.addEventListener('pointerdown',function(e){
+  var r=document.createElement('div');r.className='ripple';
+  r.style.left=e.clientX+'px';r.style.top=e.clientY+'px';
+  document.body.appendChild(r);setTimeout(function(){r.remove()},500);
+});
+</script>
 </body>
 </html>
